@@ -2,7 +2,8 @@
 
 
 ## Integrantes
+
 | Nombre | Correo | Usuario |
-| :--- | :---: | ---: |
+| :---: | :---: | :---: |
 | Santiago Hernandez Becerra | santiagohernandezbecerra@gmail.com | santiago-hb |
 | Valentina Tapasco Tapasco | valentapascota12@gmail.com | valu180 |
