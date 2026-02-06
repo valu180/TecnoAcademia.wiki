@@ -7,3 +7,9 @@
 | :---: | :---: | :---: |
 | Santiago Hernandez Becerra | santiagohernandezbecerra@gmail.com | santiago-hb |
 | Valentina Tapasco Tapasco | valentapascota12@gmail.com | valu180 |
+
+
+## 🛠 Tecnologías utilizadas
+- HTML5
+- CSS3
+- JavaScript
