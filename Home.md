@@ -1,7 +1,7 @@
 <img width="562" height="134" alt="Image" src="https://github.com/user-attachments/assets/f2a01084-8b83-40c2-a692-fcccd91f4dc5" />
 
 
-Integrantes
+### Integrantes
 
 | Nombre | Correo | Usuario |
 | :---: | :---: | :---: |
