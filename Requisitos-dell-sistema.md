@@ -1,0 +1,1 @@
+Falta aclarar compatibilidad.
