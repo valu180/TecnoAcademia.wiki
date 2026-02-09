@@ -1,4 +1,4 @@
-# ⚠️ Limitaciones
+#  Limitaciones
 
 Debido a que no utiliza base de datos:
 
