@@ -1,4 +1,4 @@
-# 🧠 Decisiones Técnicas del Proyecto
+# Decisiones Técnicas del Proyecto
 
 Este documento describe las bases tecnológicas del sitio web de la **Tecnoacademia**. Se han tomado decisiones enfocadas en la ligereza, la estabilidad y la facilidad de comprensión para cualquier persona interesada en la ciencia y la tecnología.
 
