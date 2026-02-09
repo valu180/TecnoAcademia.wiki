@@ -5,6 +5,6 @@ Este sitio web es el escaparate digital de la **Tecnoacademia**, un espacio dise
 
 ### ¿Qué encontrarás en este sitio?
 - 📚 **Información educativa:** Detalle de nuestras líneas de investigación.
-- 💡 **Muestra de talento:** Proyectos destacados de nuestros aprendices.
+- 💡 **Proyectos:** Proyectos destacados de nuestros aprendices.
 - 🛠️ **Recursos:** Guía sobre qué es y cómo se constituye nuestro centro de formación.
-- 🏫 **Colegios** Espacio dedicado a nuestras instituciones aliadas.
+- 🏫 **Colegios:** Espacio dedicado a nuestras instituciones aliadas.
