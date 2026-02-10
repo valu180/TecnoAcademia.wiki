@@ -13,7 +13,7 @@ Un **mapa del sitio** (sitemap) es una representación visual o textual de la je
 A continuación, se detalla la organización de cada sección y sus sub-páginas correspondientes:
 
 ### 1. Inicio
-* Bienvenida a la pagina web
+* Conoce la tecnoAcademia 
 
 ### 2. Nosotros
 * Quienes somos y nuestro equipo de trabajo
