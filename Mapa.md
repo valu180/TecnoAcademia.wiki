@@ -19,10 +19,10 @@ A continuación, se detalla la organización de cada sección y sus sub-páginas
 * Quienes somos y nuestro equipo de trabajo
 
 ### 3. Líneas
-* **Diseño de productos.
-* **Tics e inteligencia artificial.
-* **Materiales y Biotecnología.
-* **Economía popular y campesina
+* ** Diseño de productos.
+* ** Tics e inteligencia artificial.
+* ** Materiales y Biotecnología.
+* ** Economía popular y campesina
 
 ### 4. Orientación Vocacional
 * Herramientas de apoyo.
