@@ -36,18 +36,13 @@ A continuación, se detalla la organización de cada sección y sus sub-páginas
 
 ### 🗺️ Diagrama de Flujo Visual
 
-```mermaid
-graph TD
-    A[index.html] --> B(Nosotros)
-    A --> C(Líneas)
-    A --> D(Orientación)
-    A --> E(Proyectos)
-    A --> F(Colegios)
-    
-    B --> B1[Equipo]
-    B --> B2[Historia]
-    
-    C --> C1[Diseño]
-    C --> C2[TICs/IA]
-    C --> C3[Biotec]
-    C --> C4[Eco. Popular]
+[ index.html ]
+             │
+    ┌────────┼────────┬────────┬────────┐
+    │        │        │        │        │
+[Nosotros] [Líneas] [Orientación] [Proyectos] [Colegios]
+    │        │
+    ├─Equipo ├─Diseño
+    └─Histo. ├─TICs/IA
+             ├─Biotec
+             └─Eco. Popular
