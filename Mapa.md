@@ -36,13 +36,16 @@ A continuación, se detalla la organización de cada sección y sus sub-páginas
 
 ### 🗺️ Diagrama de Flujo Visual
 
-[ index.html ]
-             │
-    ┌────────┼────────┬────────┬────────┐
-    │        │        │        │        │
-[Nosotros] [Líneas] [Orientación] [Proyectos] [Colegios]
-    │        │
-    ├─Equipo ├─Diseño
-    └─Histo. ├─TICs/IA
-             ├─Biotec
-             └─Eco. Popular
+```text
+index.html
+├── Nosotros
+│   ├── Equipo
+│   └── Historia
+├── Líneas
+│   ├── Diseño
+│   ├── TICs / IA
+│   ├── Biotecnología
+│   └── Economía Popular
+├── Orientación
+├── Proyectos
+└── Colegios
