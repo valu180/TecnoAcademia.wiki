@@ -1,5 +1,5 @@
 ### 📌 Secciones Importantes
-* [Inicio](https://github.com/usuario/repo/wiki)
-* [Objetivo](https://github.com/usuario/repo/wiki/Objetivo)
-* [Requerimientos](https://github.com/usuario/repo/wiki/Requerimientos)
-* [Mockups](https://github.com/usuario/repo/wiki/Mockups)
+* [Home](https://github.com/valu180/TecnoAcademia/wiki)
+* [Objetivo](https://github.com/valu180/TecnoAcademia/wiki/Objetivo)
+* [Requerimientos](https://github.com/valu180/TecnoAcademia/wiki/Requerimientos)
+* [Mockups](https://github.com/valu180/TecnoAcademia/wiki/Mockups)
