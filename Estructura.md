@@ -8,13 +8,27 @@ Este documento detalla la configuración del entorno de trabajo y la organizaci�
 Para asegurar que los aportes queden registrados correctamente, el entorno local debe estar configurado con las siguientes credenciales:
 
 ### Identidad del Usuario
+
 ```bash
 git config --global user.name "Tu Nombre"
 git config --global user.email "tu-correo@ejemplo.com"
+```
 
-# 📂 Estructura del Proyecto
+## 2. 📂 Estructura del Proyecto
+
+### Resumen de Directorios
+
+| Directorio / Archivo | Responsabilidad Técnica |
+| -------------------- | ----------------------- |
+| `/components` | Almacena fragmentos HTML reutilizables dentro del sitio web. |
+| `/css` | Contiene la jerarquía de estilos, incluyendo `layout.css` y la carpeta `pages`. |
+| `/js` | Gestiona la interactividad del sitio de forma modular según cada página. |
+| `/pages` | Guarda las secciones internas del sitio, manteniendo limpia la raíz del proyecto. |
+| `index.html` | Landing Page y punto de acceso principal de la aplicación web. |
+
 La organización del código sigue una arquitectura modular y atómica, separando los componentes reutilizables de la lógica específica de cada página.
 
+```text
 TecnoAcademia/
 ├── components/          # Fragmentos de HTML reutilizables (Header, Footer)
 │   ├── footer.html
@@ -34,9 +48,9 @@ TecnoAcademia/
 │   └── main.js          # Archivo JS principal
 ├── pages/               # Vistas principales del sitio (HTML)
 │   ├── lineas/          # Páginas de los laboratorios de formación
-│   ├── equipo.html      
-│   └── proyectos.html   
+│   ├── equipo.html
+│   └── proyectos.html
 ├── .gitignore           # Archivos excluidos del control de versiones
 ├── index.html           # Punto de entrada principal (Home)
 └── README.md            # Documentación técnica básica
-
+```
