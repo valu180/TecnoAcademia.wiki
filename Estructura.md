@@ -41,12 +41,14 @@ TecnoAcademia/
 └── README.md            # Documentación técnica básica
 
 
-### 🛠️ Descripción de la Arquitectura
+### Descripción de la Arquitectura
 
-| Directorio | Responsabilidad Técnica |
-| :--- | :--- |
-| **`/components`** | Almacena fragmentos HTML que se repiten en el sitio, permitiendo actualizaciones globales desde un solo archivo. |
-| **`/css`** | Implementa una jerarquía donde `layout.css` maneja el diseño general y la carpeta `pages/` los estilos visuales únicos. |
-| **`/js`** | Contiene la interactividad del sitio. Está modularizado para cargar solo los scripts necesarios según la página. |
-| **`/pages`** | Centraliza las secciones internas del sitio, manteniendo la carpeta raíz limpia. |
-| **`index.html`** | Es la Landing Page del proyecto y el punto de acceso inicial para el usuario. |
+## Estructura del Proyecto
+
+| Directorio / Archivo | Responsabilidad Técnica |
+|----------------------|-------------------------|
+| `/components` | Almacena fragmentos HTML reutilizables dentro del sitio web. |
+| `/css` | Contiene la jerarquía de estilos, incluyendo `layout.css` y la carpeta `pages`. |
+| `/js` | Gestiona la interactividad del sitio de forma modular según cada página. |
+| `/pages` | Guarda las secciones internas del sitio, manteniendo limpia la raíz del proyecto. |
+| `index.html` | Landing Page y punto de acceso principal de la aplicación web. |
