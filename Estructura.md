@@ -46,9 +46,9 @@ TecnoAcademia/
 ## Estructura del Proyecto
 
 | Directorio / Archivo | Responsabilidad Técnica |
-|----------------------|-------------------------|
-| `/components` | Almacena fragmentos HTML reutilizables dentro del sitio web. |
-| `/css` | Contiene la jerarquía de estilos, incluyendo `layout.css` y la carpeta `pages`. |
-| `/js` | Gestiona la interactividad del sitio de forma modular según cada página. |
-| `/pages` | Guarda las secciones internas del sitio, manteniendo limpia la raíz del proyecto. |
-| `index.html` | Landing Page y punto de acceso principal de la aplicación web. |
+| -------------------- | ----------------------- |
+| /components | Almacena fragmentos HTML reutilizables dentro del sitio web. |
+| /css | Contiene la jerarquía de estilos, incluyendo `layout.css` y la carpeta pages. |
+| /js | Gestiona la interactividad del sitio de forma modular según cada página. |
+| /pages | Guarda las secciones internas del sitio, manteniendo limpia la raíz del proyecto. |
+| index.html | Landing Page y punto de acceso principal de la aplicación web. |
